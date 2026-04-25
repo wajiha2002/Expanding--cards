@@ -1,0 +1,38 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: larger;
+    color: white;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    width:90vw;
+}
+.panel.active{
+    flex: 5;
+
+}
+.panel{
+     height: 80vh;
+  border-radius: 20px;
+  margin: 10px;
+  flex: 0.5;
+  position: relative;
+  transition: all 0.7s ease;
+}
+.panel h3{
+     position: absolute;
+  bottom: 20px;
+  left: 20px;
+  opacity: 0;
+
+}
+.panel.active h3{
+    opacity: 1;
+}
+.panel:hover {
+  transform: scale(1.05);
+}
